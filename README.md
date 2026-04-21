@@ -5,7 +5,7 @@
 ### Data Analyst en crecimiento
 ### SQL • Excel • Power BI • Python
 
-[LinkedIn](https://www.linkedin.com/in/lucas-melcon-18655434b) • [GitHub](https://github.com/LucasMelcon) • [Portfolio]([(https://lucasmelcon.github.io/portfolio-data-analyst/))
+[LinkedIn](https://www.linkedin.com/in/lucas-melcon-18655434b) • [GitHub](https://github.com/LucasMelcon) • [Portfolio](https://lucasmelcon.github.io/portfolio-data-analyst/)
 
 </div>
 
@@ -13,7 +13,7 @@
 
 ## Portfolio
 
-[Ver portfolio web de Data Analytics]([(https://lucasmelcon.github.io/portfolio-data-analyst/))
+[Ver portfolio web de Data Analytics](https://lucasmelcon.github.io/portfolio-data-analyst/)
 
 ---
 
@@ -81,6 +81,7 @@ Busco una oportunidad para desarrollarme como Data Analyst, aportar valor con an
 - LinkedIn: [lucas-melcon-18655434b](https://www.linkedin.com/in/lucas-melcon-18655434b)
 - GitHub: [LucasMelcon](https://github.com/LucasMelcon)
 - Portfolio: [Ver sitio](https://lucasmelcon.github.io/portfolio-data-analyst/)
+
 
 
 
