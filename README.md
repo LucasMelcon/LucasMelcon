@@ -1,65 +1,80 @@
 <div align="center">
 
+# Lucas Melcon
 
-Lucas Melcon
-Data Analyst en crecimiento con foco en negocio, visualizacion y decision basada en datos
-LinkedIn
-GitHub
-Email
+### Data Analyst en crecimiento
+### SQL • Excel • Power BI • Python
+
+[LinkedIn](https://www.linkedin.com/in/lucas-melcon-18655434b) • [GitHub](https://github.com/LucasMelcon)
 
 </div>
-Sobre mi
-Soy Lucas Melcon, un perfil orientado a Data Analytics, con mucho interes en convertir datos en decisiones concretas.
-Me gusta trabajar con informacion de negocio, detectar patrones, ordenar metricas y presentar hallazgos de forma clara para que tengan impacto real.
 
-Hoy estoy enfocado en seguir creciendo en:
+---
 
-SQL
-Excel
-Power BI
-Python
-Analisis de KPIs
-Visualizacion de datos
-Storytelling con datos
-Lo que puedo aportar
-Transformar datos desordenados en informacion util.
-Construir dashboards simples, claros y orientados a decisiones.
-Analizar ventas, clientes, performance y oportunidades de mejora.
-Comunicar hallazgos sin perder de vista el negocio.
-Proyectos que quiero mostrar en mi portfolio
-Aunque estoy construyendo mi camino, mi objetivo es destacar con proyectos que resuelvan preguntas reales de negocio, por ejemplo:
+## Sobre mi
 
-Analisis de ventas y rentabilidad
-Identificar categorias, productos o canales mas rentables.
-Detectar tendencias de facturacion y ticket promedio.
-Proponer decisiones comerciales basadas en datos.
-Churn y retencion de clientes
-Detectar segmentos con mayor riesgo de abandono.
-Analizar patrones de permanencia y cancelacion.
-Sugerir acciones concretas para mejorar retencion.
-Dashboard ejecutivo de performance
-Crear un tablero con KPIs clave.
-Mostrar desvio contra objetivos.
-Facilitar lectura rapida para toma de decisiones.
-Herramientas
-Excel
-SQL
-Power BI
-Python
-Pandas
+Soy Lucas Melcon, orientado a Data Analytics, visualizacion y toma de decisiones basada en datos.
 
-Objetivo actual
-Busco una oportunidad donde pueda:
+Me interesa transformar informacion en insights claros, detectar patrones relevantes y comunicar hallazgos de forma simple y util para el negocio. Busco seguir creciendo en roles donde pueda combinar analisis, aprendizaje rapido y pensamiento estrategico.
 
-aprender rapido,
-aportar criterio analitico,
-trabajar con datos de negocio,
-y seguir creciendo como Data Analyst.
-Contacto
-GitHub: github.com/LucasMelcon
-LinkedIn: linkedin.com/in/lucas-melcon-18655434b
-Email: tuemail@gmail.com
-<div align="center"> <sub>Si los datos cuentan una historia, quiero ser quien la traduzca en decisiones.</sub> </div>
+---
+
+## Perfil profesional
+
+- Analisis de datos con foco en negocio
+- Armado de dashboards e indicadores
+- Exploracion, limpieza y organizacion de informacion
+- Visualizacion clara para facilitar decisiones
+- Comunicacion de resultados de manera concreta
+
+---
+
+## Herramientas
+
+<p>
+  <img src="https://img.shields.io/badge/Excel-1D6F42?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-0F766E?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111827" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+</p>
+
+---
+
+## Lo que puedo aportar
+
+- Convertir datos en informacion accionable
+- Detectar oportunidades de mejora a partir de metricas
+- Crear reportes y dashboards faciles de interpretar
+- Traducir datos tecnicos en mensajes claros para negocio
+- Trabajar con objetivos, KPIs y seguimiento de resultados
+
+---
+
+## Proyectos que quiero destacar
+
+### Analisis de ventas y rentabilidad
+Estudio de ventas por canal, categoria o producto para detectar oportunidades comerciales y mejorar margen.
+
+### Churn y retencion de clientes
+Analisis de comportamiento de clientes para identificar riesgo de abandono y proponer acciones de retencion.
+
+### Dashboard ejecutivo de performance
+Visualizacion de KPIs clave para seguimiento de objetivos, resultados y desvio contra metas.
+
+---
+
+## Objetivo actual
+
+Busco una oportunidad para desarrollarme como Data Analyst, aportar valor con analisis claros y seguir creciendo tanto en herramientas como en criterio de negocio.
+
+---
+
+## Contacto
+
+- LinkedIn: [lucas-melcon-18655434b](https://www.linkedin.com/in/lucas-melcon-18655434b)
+- GitHub: [LucasMelcon](https://github.com/LucasMelcon)
+
 
 <!--
 **LucasMelcon/LucasMelcon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
